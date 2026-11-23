@@ -773,8 +773,15 @@
         }
 
         @keyframes badgePulse {
-            0%, 100% { box-shadow: 0 0 0 0 rgba(0, 102, 204, 0.4); }
-            50% { box-shadow: 0 0 0 8px rgba(0, 102, 204, 0); }
+
+            0%,
+            100% {
+                box-shadow: 0 0 0 0 rgba(0, 102, 204, 0.4);
+            }
+
+            50% {
+                box-shadow: 0 0 0 8px rgba(0, 102, 204, 0);
+            }
         }
 
         .facility-badge .badge-dot {
@@ -786,8 +793,15 @@
         }
 
         @keyframes dotBlink {
-            0%, 100% { opacity: 1; }
-            50% { opacity: 0.3; }
+
+            0%,
+            100% {
+                opacity: 1;
+            }
+
+            50% {
+                opacity: 0.3;
+            }
         }
 
         .facility-heading {
@@ -838,7 +852,8 @@
         .video-overlay {
             position: absolute;
             inset: 0;
-            bottom: 56px; /* sit above controls bar */
+            bottom: 56px;
+            /* sit above controls bar */
             display: flex;
             flex-direction: column;
             align-items: center;
@@ -883,7 +898,7 @@
         }
 
         .play-label {
-            color: rgba(255,255,255,0.85);
+            color: rgba(255, 255, 255, 0.85);
             font-size: 0.85rem;
             font-weight: 600;
             letter-spacing: 1.5px;
@@ -897,7 +912,7 @@
             gap: 10px;
             padding: 0 16px;
             height: 56px;
-            background: linear-gradient(to top, rgba(0,5,20,0.97), rgba(0,10,35,0.92));
+            background: linear-gradient(to top, rgba(0, 5, 20, 0.97), rgba(0, 10, 35, 0.92));
             border-radius: 0 0 20px 20px;
             user-select: none;
             position: relative;
@@ -907,7 +922,7 @@
         .vc-btn {
             background: none;
             border: none;
-            color: rgba(255,255,255,0.85);
+            color: rgba(255, 255, 255, 0.85);
             font-size: 1rem;
             cursor: pointer;
             padding: 6px 8px;
@@ -921,7 +936,7 @@
 
         .vc-btn:hover {
             color: #fff;
-            background: rgba(0,102,204,0.3);
+            background: rgba(0, 102, 204, 0.3);
         }
 
         /* Progress scrubber */
@@ -931,7 +946,7 @@
             appearance: none;
             height: 4px;
             border-radius: 4px;
-            background: rgba(255,255,255,0.18);
+            background: rgba(255, 255, 255, 0.18);
             outline: none;
             cursor: pointer;
             transition: height 0.15s ease;
@@ -949,7 +964,7 @@
             width: 80px;
             height: 4px;
             border-radius: 4px;
-            background: rgba(255,255,255,0.18);
+            background: rgba(255, 255, 255, 0.18);
             outline: none;
             cursor: pointer;
             accent-color: #0066cc;
@@ -957,7 +972,7 @@
         }
 
         .vc-time {
-            color: rgba(200,220,255,0.75);
+            color: rgba(200, 220, 255, 0.75);
             font-size: 0.75rem;
             font-weight: 500;
             white-space: nowrap;
@@ -966,7 +981,7 @@
         }
 
         .vc-title {
-            color: rgba(200,220,255,0.6);
+            color: rgba(200, 220, 255, 0.6);
             font-size: 0.78rem;
             font-weight: 500;
             white-space: nowrap;
@@ -978,7 +993,7 @@
         .vc-divider {
             width: 1px;
             height: 20px;
-            background: rgba(255,255,255,0.15);
+            background: rgba(255, 255, 255, 0.15);
             flex-shrink: 0;
         }
 
@@ -1007,9 +1022,17 @@
         }
 
         @media (max-width: 640px) {
-            .vc-title { display: none; }
-            .vc-volume { width: 55px; }
-            .vc-divider { display: none; }
+            .vc-title {
+                display: none;
+            }
+
+            .vc-volume {
+                width: 55px;
+            }
+
+            .vc-divider {
+                display: none;
+            }
         }
 
         /* Facility highlights row */
@@ -1074,9 +1097,19 @@
         }
 
         @media (max-width: 768px) {
-            .facility-heading { font-size: 2rem; }
-            .facility-highlights { grid-template-columns: 1fr; }
-            .video-caption-bar { flex-direction: column; align-items: flex-start; gap: 4px; }
+            .facility-heading {
+                font-size: 2rem;
+            }
+
+            .facility-highlights {
+                grid-template-columns: 1fr;
+            }
+
+            .video-caption-bar {
+                flex-direction: column;
+                align-items: flex-start;
+                gap: 4px;
+            }
         }
 
         .guarantee-grid {
@@ -1473,15 +1506,11 @@
                     Virtual Tour
                 </div>
                 <h2 class="facility-heading">Step Inside Our <span>World-Class</span> Facility</h2>
-                <p class="facility-subtext">Experience the warm, loving environment where our Pomeranian puppies are raised — clean, spacious, and designed with their wellbeing at heart.</p>
+                <p class="facility-subtext">Experience the warm, loving environment where our Pomeranian puppies are
+                    raised — clean, spacious, and designed with their wellbeing at heart.</p>
 
                 <div class="facility-video-wrapper" id="facilityVideoWrapper">
-                    <video
-                        id="facilityVideo"
-                        src="./media/facility.mp4"
-                        playsinline
-                        preload="metadata"
-                    ></video>
+                    <video id="facilityVideo" src="./media/facility.mp4" playsinline preload="metadata"></video>
 
                     <!-- Big centred play overlay (click to play) -->
                     <div class="video-overlay" id="videoOverlay">
@@ -1515,7 +1544,8 @@
                         <div class="vc-divider"></div>
 
                         <!-- Title -->
-                        <span class="vc-title"><i class="fas fa-map-marker-alt" style="margin-right:4px;color:#4da6ff;"></i>Northampton, UK</span>
+                        <span class="vc-title"><i class="fas fa-map-marker-alt"
+                                style="margin-right:4px;color:#4da6ff;"></i>Northampton, UK</span>
 
                         <div class="vc-divider"></div>
 
@@ -1531,17 +1561,20 @@
                     <div class="highlight-card">
                         <div class="highlight-icon"><i class="fas fa-home"></i></div>
                         <div class="highlight-title">Home-Raised</div>
-                        <div class="highlight-desc">Every puppy is raised indoors in a warm family environment from day one.</div>
+                        <div class="highlight-desc">Every puppy is raised indoors in a warm family environment from day
+                            one.</div>
                     </div>
                     <div class="highlight-card">
                         <div class="highlight-icon"><i class="fas fa-broom"></i></div>
                         <div class="highlight-title">Spotless &amp; Safe</div>
-                        <div class="highlight-desc">Rigorous hygiene standards maintained throughout all areas of our facility.</div>
+                        <div class="highlight-desc">Rigorous hygiene standards maintained throughout all areas of our
+                            facility.</div>
                     </div>
                     <div class="highlight-card">
                         <div class="highlight-icon"><i class="fas fa-leaf"></i></div>
                         <div class="highlight-title">Open Spaces</div>
-                        <div class="highlight-desc">Puppies enjoy supervised outdoor playtime for healthy socialisation.</div>
+                        <div class="highlight-desc">Puppies enjoy supervised outdoor playtime for healthy socialisation.
+                        </div>
                     </div>
                 </div>
             </div>
@@ -1640,7 +1673,7 @@
             <div class="footer-content">
                 <div class="footer-section">
                     <h3>Contact Us</h3>
-                    <p>+44 7594 609274</p>
+                    <p></p>
                     <p>ira.chizh2204@gmail.com</p>
                     <p>Manfield Place, Northampton, NN5 7FN</p>
                 </div>
@@ -2049,19 +2082,19 @@
 
         // ── Professional Custom Video Player ──
         (function () {
-            const wrapper   = document.getElementById('facilityVideoWrapper');
-            const video     = document.getElementById('facilityVideo');
-            const overlay   = document.getElementById('videoOverlay');
-            const overlayBtn= document.getElementById('overlayPlayBtn');
-            const btnPP     = document.getElementById('vcPlayPause');
-            const iconPP    = document.getElementById('vcPlayIcon');
-            const progress  = document.getElementById('vcProgress');
-            const timeEl    = document.getElementById('vcTime');
-            const btnMute   = document.getElementById('vcMute');
-            const volIcon   = document.getElementById('vcVolIcon');
+            const wrapper = document.getElementById('facilityVideoWrapper');
+            const video = document.getElementById('facilityVideo');
+            const overlay = document.getElementById('videoOverlay');
+            const overlayBtn = document.getElementById('overlayPlayBtn');
+            const btnPP = document.getElementById('vcPlayPause');
+            const iconPP = document.getElementById('vcPlayIcon');
+            const progress = document.getElementById('vcProgress');
+            const timeEl = document.getElementById('vcTime');
+            const btnMute = document.getElementById('vcMute');
+            const volIcon = document.getElementById('vcVolIcon');
             const volSlider = document.getElementById('vcVolume');
-            const btnFs     = document.getElementById('vcFullscreen');
-            const fsIcon    = document.getElementById('vcFsIcon');
+            const btnFs = document.getElementById('vcFullscreen');
+            const fsIcon = document.getElementById('vcFsIcon');
             if (!wrapper || !video) return;
 
             /* ── Helpers ── */
@@ -2082,21 +2115,21 @@
             }
 
             function setVolIcon(vol, muted) {
-                if (muted || vol === 0)  volIcon.className = 'fas fa-volume-mute';
-                else if (vol < 0.5)      volIcon.className = 'fas fa-volume-down';
-                else                     volIcon.className = 'fas fa-volume-up';
+                if (muted || vol === 0) volIcon.className = 'fas fa-volume-mute';
+                else if (vol < 0.5) volIcon.className = 'fas fa-volume-down';
+                else volIcon.className = 'fas fa-volume-up';
             }
 
             /* ── Play / Pause ── */
             function togglePlay() {
                 if (video.paused) { video.play(); }
-                else              { video.pause(); }
+                else { video.pause(); }
             }
 
             overlay.addEventListener('click', togglePlay);
-            btnPP.addEventListener('click',   togglePlay);
+            btnPP.addEventListener('click', togglePlay);
 
-            video.addEventListener('play',  () => setPlaying(true));
+            video.addEventListener('play', () => setPlaying(true));
             video.addEventListener('pause', () => setPlaying(false));
             video.addEventListener('ended', () => { setPlaying(false); progress.value = 0; timeEl.textContent = fmtTime(0) + ' / ' + fmtTime(video.duration); });
 
@@ -2119,7 +2152,7 @@
             /* ── Volume ── */
             volSlider.addEventListener('input', () => {
                 video.volume = volSlider.value;
-                video.muted  = false;
+                video.muted = false;
                 setVolIcon(video.volume, false);
             });
 
@@ -2149,11 +2182,11 @@
             wrapper.setAttribute('tabindex', '0');
             wrapper.addEventListener('keydown', (e) => {
                 if (e.code === 'Space') { e.preventDefault(); togglePlay(); }
-                if (e.code === 'KeyF')  { btnFs.click(); }
+                if (e.code === 'KeyF') { btnFs.click(); }
                 if (e.code === 'ArrowRight') { video.currentTime = Math.min(video.duration, video.currentTime + 5); }
-                if (e.code === 'ArrowLeft')  { video.currentTime = Math.max(0, video.currentTime - 5); }
-                if (e.code === 'ArrowUp')    { video.volume = Math.min(1, video.volume + 0.1); volSlider.value = video.volume; setVolIcon(video.volume, false); }
-                if (e.code === 'ArrowDown')  { video.volume = Math.max(0, video.volume - 0.1); volSlider.value = video.volume; setVolIcon(video.volume, false); }
+                if (e.code === 'ArrowLeft') { video.currentTime = Math.max(0, video.currentTime - 5); }
+                if (e.code === 'ArrowUp') { video.volume = Math.min(1, video.volume + 0.1); volSlider.value = video.volume; setVolIcon(video.volume, false); }
+                if (e.code === 'ArrowDown') { video.volume = Math.max(0, video.volume - 0.1); volSlider.value = video.volume; setVolIcon(video.volume, false); }
             });
         })();
 
